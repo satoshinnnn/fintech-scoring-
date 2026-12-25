@@ -1,0 +1,190 @@
+{
+  "bank_name": "Techcombank",
+  "report_year": 2025,
+  "currency": "VND",
+  "channels_and_adoption": {
+    "mobile_and_ekyc": {
+      "depth": 2,
+      "summary": "Techcombank operates a digital banking platform and mobile apps serving over 18.0 million retail and corporate customers, featuring instant digital card activation and integration with Apple Pay, Google Pay, and Samsung Pay.",
+      "page_numbers": [
+        9,
+        27
+      ],
+      "quote": "We serve our customers through our market-leading digital banking platform and mobile apps"
+    },
+    "digital_payments": {
+      "depth": 2,
+      "summary": "Provided digital card formats, online payments, digital wallet integration (Apple Pay, Google Pay, Samsung Pay), and cardless ATM withdrawals.",
+      "page_numbers": [
+        27
+      ],
+      "quote": "Customers can use the Eco Card for online payments, integration with digital wallets such as Apple Pay, Google Pay and Samsung Pay, and cardless ATM withdrawals at Techcombank."
+    },
+    "digital_transaction_ratio_pct": {
+      "value": null,
+      "unit": "%",
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_customer_penetration_pct": {
+      "value": null,
+      "unit": "%",
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_users_millions": {
+      "value": 18.0,
+      "unit": "million_users",
+      "disclosed": true,
+      "page_number": 9,
+      "quote": "We provide a comprehensive range of banking, wealth management and protection products and services to more than 18.0 million retail and corporate customers across Vietnam."
+    }
+  },
+  "core_tech_and_innovation": {
+    "ai_ml_data": {
+      "depth": 3,
+      "summary": "Techcombank received awards from Global Finance, The Asset, and TAB Global for achievements in data and AI, deployed advanced Data Lake controls, data classification, and held specialized training like the 'AI Thực Chiến' programme and Datathon competitions.",
+      "page_numbers": [
+        16,
+        48,
+        54,
+        61
+      ],
+      "quote": "receiving awards from Global Finance, The Asset, and TAB Global for its achievements in data and artificial intelligence."
+    },
+    "cloud_core_modernization": {
+      "depth": 2,
+      "summary": "Launched the Architecture Academy to enable software developers to take on Solution Architect roles for scalable, secure, and future-ready systems.",
+      "page_numbers": [
+        48
+      ],
+      "quote": "For the first time, the Architecture Academy was launched, enabling software developers to take on the crucial role of Solution Architect – a specialized position essential for designing scalable, secure, and future-ready systems."
+    },
+    "open_banking_apis": {
+      "depth": 0,
+      "summary": "Not specifically detailed in the provided sustainability report excerpt.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "cybersecurity_trust": {
+      "depth": 3,
+      "summary": "Deployed Data Loss Prevention (DLP), Microsoft Azure Information Protection, role-based and attribute-based access controls, encryption, anonymisation, and secure Data Lake controls with zero material data incidents recorded.",
+      "page_numbers": [
+        54
+      ],
+      "quote": "Advanced security technologies are deployed, including Data Loss Prevention (DLP), Microsoft Azure Information Protection, role-based and attribute-based access controls, data classification, encryption, anonymisation and secure Data Lake controls."
+    },
+    "fintech_ecosystem_rd": {
+      "depth": 3,
+      "summary": "Total R&D expense in 2025 was VND 1,673 billion, an increase of 40% compared to 2024.",
+      "page_numbers": [
+        15
+      ],
+      "quote": "Total R&D expense in 2025 was VND 1,673 billion, increase 40% compared to 2024"
+    }
+  },
+  "financial_metrics": {
+    "cir_pct": {
+      "value": 30.8,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 40,
+      "quote": "Cost-to-income ratio: 2023: 33.1%, 2024: 32.7%, 2025: 30.8%"
+    },
+    "casa_pct": {
+      "value": null,
+      "unit": "%",
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "non_interest_income_pct": {
+      "value": null,
+      "unit": "%",
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "strategic_investment": {
+    "tech_investment_disclosure": {
+      "depth": 3,
+      "summary": "Explicitly disclosed total R&D and digital capability investments, including a 40% increase in R&D expenses reaching VND 1,673 billion in 2025.",
+      "page_numbers": [
+        15,
+        48
+      ],
+      "quote": "Total R&D expense in 2025 was VND 1,673 billion, increase 40% compared to 2024"
+    },
+    "it_spend_or_software_value": {
+      "value": 1673.0,
+      "unit": "VND_billion",
+      "disclosed": true,
+      "page_number": 15,
+      "quote": "Total R&D expense in 2025 was VND 1,673 billion, increase 40% compared to 2024"
+    },
+    "tech_staff_share_pct": {
+      "value": 15.0,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 48,
+      "quote": "future capability development programs related to technology, data, digitisation and agility accounted for ~15% of training time or 147,881 hours."
+    }
+  },
+  "extraction_notes": "The provided document is Techcombank's Sustainability Report 2025. Financial figures cited are sourced from the Economic Contribution and Highlights sections of this report.",
+  "metadata": {
+    "source_file": "tcb_2025.pdf",
+    "total_pages": 83,
+    "scanned_pages": 1,
+    "selected_tech_pages": [
+      9,
+      54,
+      62,
+      16,
+      56,
+      53,
+      48,
+      11,
+      55,
+      71,
+      27,
+      58
+    ],
+    "selected_financial_pages": [
+      40,
+      39,
+      59,
+      48,
+      15,
+      35,
+      25,
+      8
+    ],
+    "pages_sent_to_extractor": [
+      8,
+      9,
+      11,
+      15,
+      16,
+      25,
+      27,
+      35,
+      39,
+      40,
+      48,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      62,
+      71
+    ],
+    "extractor_mode": "gemini",
+    "model_name": "gemini-3.5-flash-lite",
+    "from_cache": false
+  }
+}

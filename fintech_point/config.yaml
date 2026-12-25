@@ -1,0 +1,222 @@
+# Fintech Readiness & Maturity Scoring Configuration
+# Calibrated for Vietnamese Commercial Banks (English Annual Reports)
+# All weights and thresholds can be adjusted freely without modifying code.
+
+project:
+  name: "Vietnam Bank Fintech Scoring"
+  cache_dir: "data/cache"
+  raw_pdf_dir: "data/raw_pdfs"
+
+gemini:
+  model: "gemini-3.8-flash"
+  fallback_models:
+    - "gemini-3.5-flash-lite"
+    - "gemini-3.7-flash"
+    - "gemini-3.6-flash"
+    - "gemini-3.5-flash"
+    - "gemini-3.1-flash-lite"
+  temperature: 0.0
+  max_chars_per_page: 12000
+  # Attach JPEG snapshots of top filtered pages so infographics/charts are read visually too
+  vision_pages_for_text_pdf: 8
+  vision_pages_for_scanned_pdf: 16
+
+filtering:
+  top_tech_pages: 12
+  top_financial_pages: 8
+  max_total_pages_to_ai: 20
+  min_chars_per_page: 80
+  # Relative weight of exact keyword hits vs BM25 lexical similarity
+  bm25_weight: 0.45
+  keyword_weight: 0.55
+
+  tech_keywords:
+    "digital transformation": 2.5
+    "digital banking": 2.2
+    "mobile banking": 2.0
+    "mobile app": 2.0
+    "ekyc": 2.5
+    "digital onboarding": 2.2
+    "artificial intelligence": 2.4
+    "generative ai": 2.5
+    "genai": 2.5
+    "machine learning": 2.2
+    "big data": 2.0
+    "data lake": 2.0
+    "cloud": 1.8
+    "cloud-native": 2.2
+    "aws": 2.0
+    "azure": 1.8
+    "microservices": 2.0
+    "core banking": 2.0
+    "open api": 2.4
+    "open banking": 2.4
+    "baas": 2.4
+    "banking-as-a-service": 2.4
+    "embedded finance": 2.2
+    "partner ecosystem": 2.1
+    "digital ecosystem": 2.2
+    "omnichannel": 2.0
+    "data platform": 2.1
+    "data lakehouse": 2.2
+    "zero fee": 1.9
+    "vietqr": 2.0
+    "merchant": 1.7
+    "cybersecurity": 2.0
+    "information security": 1.8
+    "iso 27001": 2.2
+    "biometric": 2.0
+    "zero trust": 2.2
+    "qr code": 1.8
+    "contactless": 1.8
+    "cashless": 1.8
+    "digital transaction": 2.4
+    "digital channel": 2.2
+    "active digital": 2.3
+    "fintech": 2.3
+    "innovation lab": 2.2
+    "blockchain": 2.0
+    "api": 1.8
+    "automation": 1.7
+    "rpa": 1.9
+
+  financial_keywords:
+    "financial highlights": 2.5
+    "key financial": 2.4
+    "key ratios": 2.5
+    "key performance indicators": 2.2
+    "cost-to-income": 3.0
+    "cost to income": 3.0
+    "cir": 2.4
+    "casa": 3.0
+    "current and savings account": 3.0
+    "current account": 2.5
+    "demand deposit": 2.5
+    "low-cost funding": 2.4
+    "deposit mix": 2.3
+    "non-interest income": 2.8
+    "net interest income": 2.5
+    "net fee and commission": 2.8
+    "net fee income": 2.6
+    "total operating income": 2.7
+    "operating income": 2.3
+    "operating expenses": 2.3
+    "income statement": 2.5
+    "statement of profit or loss": 2.5
+    "balance sheet": 2.2
+    "statement of financial position": 2.4
+    "intangible assets": 2.2
+    "computer software": 2.4
+    "software": 1.6
+    "technology investment": 2.4
+    "it expenditure": 2.4
+    "information technology": 1.8
+    "digital investment": 2.4
+
+scoring:
+  # Top-level pillar weights (automatically normalized if adjusted, default sums to 100)
+  pillar_weights:
+    digital_channels_adoption: 30.0
+    core_tech_innovation: 30.0
+    digital_linked_financials: 25.0
+    tech_investment_substantiveness: 15.0
+
+  # Sub-weights within each pillar (normalized internally)
+  sub_weights:
+    digital_channels_adoption:
+      mobile_and_ekyc: 10.0
+      digital_payments: 10.0
+      digital_customer_penetration: 10.0
+    core_tech_innovation:
+      ai_ml_data: 8.0
+      cloud_core_modernization: 6.0
+      open_banking_apis: 6.0
+      cybersecurity_trust: 5.0
+      fintech_ecosystem_rd: 5.0
+    digital_linked_financials:
+      cir_pct: 10.0
+      casa_pct: 8.0
+      non_interest_income_pct: 7.0
+    tech_investment_substantiveness:
+      tech_investment_disclosure: 8.0
+      substantive_disclosure_ratio: 7.0
+
+  # Calibrated benchmark tiers for Vietnamese commercial banks
+  thresholds:
+    # Lower CIR = higher operational efficiency
+    cir_pct:
+      direction: "lower_better"
+      tiers:
+        - max: 30.0
+          ratio: 1.00
+        - max: 35.0
+          ratio: 0.75
+        - max: 42.0
+          ratio: 0.50
+        - max: 100.0
+          ratio: 0.25
+
+    # Higher CASA = stickier mobile/payment ecosystem
+    casa_pct:
+      direction: "higher_better"
+      tiers:
+        - min: 35.0
+          ratio: 1.00
+        - min: 25.0
+          ratio: 0.75
+        - min: 15.0
+          ratio: 0.50
+        - min: 0.0
+          ratio: 0.25
+
+    # Higher Non-Interest / Fee income share = diversified digital/service revenue
+    non_interest_income_pct:
+      direction: "higher_better"
+      tiers:
+        - min: 30.0
+          ratio: 1.00
+        - min: 22.0
+          ratio: 0.75
+        - min: 15.0
+          ratio: 0.50
+        - min: 0.0
+          ratio: 0.25
+
+    # Digital transactions share (leaders in Vietnam exceed 90-98%)
+    digital_transaction_ratio_pct:
+      direction: "higher_better"
+      tiers:
+        - min: 95.0
+          ratio: 1.00
+        - min: 88.0
+          ratio: 0.80
+        - min: 75.0
+          ratio: 0.55
+        - min: 0.0
+          ratio: 0.30
+
+    # Active digital users (% of customer base if disclosed)
+    digital_customer_penetration_pct:
+      direction: "higher_better"
+      tiers:
+        - min: 80.0
+          ratio: 1.00
+        - min: 65.0
+          ratio: 0.80
+        - min: 45.0
+          ratio: 0.55
+        - min: 0.0
+          ratio: 0.30
+
+    # Fallback scale when banks disclose digital user count (millions) instead of %
+    digital_users_millions:
+      direction: "higher_better"
+      tiers:
+        - min: 15.0
+          ratio: 1.00
+        - min: 8.0
+          ratio: 0.80
+        - min: 3.0
+          ratio: 0.55
+        - min: 0.0
+          ratio: 0.30

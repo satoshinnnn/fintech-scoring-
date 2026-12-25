@@ -1,0 +1,189 @@
+{
+  "bank_name": "Vietcombank Securities Company Limited (VCBS)",
+  "report_year": 2025,
+  "currency": "VND",
+  "channels_and_adoption": {
+    "mobile_and_ekyc": {
+      "depth": 2,
+      "summary": "VCBS previously launched an online securities account opening feature using eKYC technology as noted in historical milestones.",
+      "page_numbers": [
+        9
+      ],
+      "quote": "Launching the online securities account opening feature using eKYC technology, enabling customers to complete the process easily, save time, and ensure full security."
+    },
+    "digital_payments": {
+      "depth": 1,
+      "summary": "Mention of online trading platforms and digital trading capabilities without specific quantitative metrics on digital payment values.",
+      "page_numbers": [
+        27,
+        28
+      ],
+      "quote": "The launch of the V-Invest trading website is an important foundation for VCBS to move toward a “One destination, multiple services” model..."
+    },
+    "digital_transaction_ratio_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_customer_penetration_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_users_millions": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "core_tech_and_innovation": {
+    "ai_ml_data": {
+      "depth": 1,
+      "summary": "General mention of advanced technology and data analytics systems for risk management and forecasting.",
+      "page_numbers": [
+        14
+      ],
+      "quote": "VCBS will continue investing in advanced technology and data analytics systems to proactively identify potential risks..."
+    },
+    "cloud_core_modernization": {
+      "depth": 2,
+      "summary": "Successfully converted and upgraded its new trading core system to comply with KRX requirements.",
+      "page_numbers": [
+        27
+      ],
+      "quote": "In 2025, VCBS successfully converted and upgraded its new trading system to comply with KRX requirements."
+    },
+    "open_banking_apis": {
+      "depth": 2,
+      "summary": "Provided EMSX & FIX trading (Execution Management System & Financial Information eXchange) on Bloomberg for institutional clients.",
+      "page_numbers": [
+        25
+      ],
+      "quote": "Providing comprehensive equity services, including: EMSX & FIX trading (Execution Management System & Financial Information eXchange) on Bloomberg..."
+    },
+    "cybersecurity_trust": {
+      "depth": 2,
+      "summary": "Disclosed multi-layer cybersecurity defense system, 24/7 security monitoring, and disaster recovery drills.",
+      "page_numbers": [
+        14
+      ],
+      "quote": "In the coming year, VCBS will continue improving its multi-layer cybersecurity defense system and implement 24/7 security monitoring solutions..."
+    },
+    "fintech_ecosystem_rd": {
+      "depth": 2,
+      "summary": "Deployed innovation initiatives such as the automatic transaction result update system for foreign institutional clients (automatic order update BOT).",
+      "page_numbers": [
+        25
+      ],
+      "quote": "Won the Consolation Prize in the banking sector competition “Journey of innovation - Aspiration to rise” for the initiative: Automatic transaction result update system for foreign institutional clients (automatic order update BOT);"
+    }
+  },
+  "financial_metrics": {
+    "cir_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "casa_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "non_interest_income_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "strategic_investment": {
+    "tech_investment_disclosure": {
+      "depth": 1,
+      "summary": "General commitment to promoting digital transformation and upgrading digital trading platforms.",
+      "page_numbers": [
+        28
+      ],
+      "quote": "Promoting digital transformation and continuing to upgrade and develop the digital trading platforms of VCBS and Vietcombank..."
+    },
+    "it_spend_or_software_value": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "tech_staff_share_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "extraction_notes": "The analyzed document is the Annual Report of Vietcombank Securities Company Limited (VCBS), which is a securities subsidiary rather than a commercial bank. Therefore, banking-specific metrics like CASA are not applicable or disclosed.",
+  "metadata": {
+    "source_file": "vcb_2025.pdf",
+    "total_pages": 68,
+    "scanned_pages": 1,
+    "selected_tech_pages": [
+      28,
+      9,
+      18,
+      27,
+      21,
+      4,
+      14,
+      25,
+      43,
+      12,
+      8,
+      17
+    ],
+    "selected_financial_pages": [
+      47,
+      63,
+      50,
+      49,
+      44,
+      38,
+      46,
+      34
+    ],
+    "pages_sent_to_extractor": [
+      4,
+      8,
+      9,
+      12,
+      14,
+      17,
+      18,
+      21,
+      25,
+      27,
+      28,
+      34,
+      38,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      63
+    ],
+    "extractor_mode": "gemini",
+    "model_name": "gemini-3.5-flash-lite",
+    "from_cache": false
+  }
+}

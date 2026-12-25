@@ -1,0 +1,129 @@
+{
+  "bank_name": "SBG",
+  "report_year": 2025,
+  "currency": null,
+  "channels_and_adoption": {
+    "mobile_and_ekyc": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "digital_payments": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "digital_transaction_ratio_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_customer_penetration_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_users_millions": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "core_tech_and_innovation": {
+    "ai_ml_data": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "cloud_core_modernization": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "open_banking_apis": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "cybersecurity_trust": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "fintech_ecosystem_rd": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    }
+  },
+  "financial_metrics": {
+    "cir_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "casa_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "non_interest_income_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "strategic_investment": {
+    "tech_investment_disclosure": {
+      "depth": 0,
+      "summary": "Not mentioned in the provided pages.",
+      "page_numbers": [],
+      "quote": null
+    },
+    "it_spend_or_software_value": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "tech_staff_share_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "extraction_notes": "No filtered pages were provided in the context.",
+  "metadata": {
+    "source_file": "sbg_2025.pdf",
+    "total_pages": 77,
+    "scanned_pages": 77,
+    "selected_tech_pages": [],
+    "selected_financial_pages": [],
+    "pages_sent_to_extractor": [],
+    "extractor_mode": "gemini",
+    "model_name": "gemini-3.5-flash-lite",
+    "from_cache": false
+  }
+}

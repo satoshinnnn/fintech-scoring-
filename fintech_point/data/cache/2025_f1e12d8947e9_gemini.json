@@ -1,0 +1,184 @@
+{
+  "bank_name": "Military Commercial Joint Stock Bank",
+  "report_year": 2025,
+  "currency": "VND",
+  "channels_and_adoption": {
+    "mobile_and_ekyc": {
+      "depth": 3,
+      "summary": "MB applied eKYC and biometric authentication including facial recognition, fingerprint, and iris recognition for account opening and transactions across channels, supporting 35 million customers.",
+      "page_numbers": [
+        29,
+        105
+      ],
+      "quote": "Biometric technology: applying facial recognition, fingerprint, and iris recognition for transaction authentication and electronic account opening (eKYC)"
+    },
+    "digital_payments": {
+      "depth": 3,
+      "summary": "MB launched the One-touch/Touch Account product enabling accounts directly on Apple Pay and Google Pay, and established a centralized Payment Platform (PMP) processing 37 million requests per day.",
+      "page_numbers": [
+        34,
+        65,
+        128
+      ],
+      "quote": "In 2025, the Bank successfully launched the One-touch Account product, enabling customers to use their current accounts directly as a funding source on Apple Pay and Google Pay."
+    },
+    "digital_transaction_ratio_pct": {
+      "value": 98.9,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 67,
+      "quote": "The overall digital transaction rate reached approximately 98.9%, including 99.32% of transactions conducted digitally at transaction centers, 99.4% of fund transfers via digital channels, 94.3% of savings transactions, and 93.2% of ATM/CRM withdrawals."
+    },
+    "digital_customer_penetration_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    },
+    "digital_users_millions": {
+      "value": 35.0,
+      "unit": "million_users",
+      "disclosed": true,
+      "page_number": 29,
+      "quote": "From a milestone of 5 million customers in its first 25 years, the customer base had grown to more than 35 million by 2025."
+    }
+  },
+  "core_tech_and_innovation": {
+    "ai_ml_data": {
+      "depth": 3,
+      "summary": "MB deployed AI-powered chatbots handling 85% of customer inquiries, Document AI with 83% accuracy, big data analytics for product personalization, and fraud/risk detection mechanisms.",
+      "page_numbers": [
+        67,
+        105
+      ],
+      "quote": "Document AI achieved an automated document-processing accuracy rate of approximately 83%, while chatbot-based services handled approximately 85% of customer inquiries."
+    },
+    "cloud_core_modernization": {
+      "depth": 2,
+      "summary": "MB utilized cloud computing to ensure performance, stability, rapid scalability, and reduced operational costs for banking systems.",
+      "page_numbers": [
+        105
+      ],
+      "quote": "Cloud computing provides flexible infrastructure, rapid scalability, and reduced operational costs for banking systems"
+    },
+    "open_banking_apis": {
+      "depth": 2,
+      "summary": "MB integrated banking services into partners' digital platforms like e-wallets, e-commerce, and ride-hailing applications, and established direct API integration with business sales systems.",
+      "page_numbers": [
+        33,
+        105
+      ],
+      "quote": "MB integrates banking services into partners’ digital platforms (such as e-wallets, e-commerce platforms, and ride-hailing applications) to create a convenient ecosystem"
+    },
+    "cybersecurity_trust": {
+      "depth": 3,
+      "summary": "MB deployed a three-layer App Protection solution incorporating NFC, ZDefend, GlueShield, and AI-based technologies, achieving a 95% customer protection rate.",
+      "page_numbers": [
+        128
+      ],
+      "quote": "MB also strengthened security with a three-layer App Protection solution incorporating NFC, ZDefend, GlueShield, and AI-based technologies, achieving a 95% customer protection rate."
+    },
+    "fintech_ecosystem_rd": {
+      "depth": 2,
+      "summary": "MB operated digital factories, launched a new technology project every 10 days, and developed core platforms on schedule.",
+      "page_numbers": [
+        29
+      ],
+      "quote": "On average, MB launched a new technology project into operation every 10 days. In 2025, the Bank successfully completed several key projects of “digital factories” and developed core platforms on schedule"
+    }
+  },
+  "financial_metrics": {
+    "cir_pct": {
+      "value": 29.1,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 29,
+      "quote": "Cost to income ratio (CIR) | % | 31.5 | 30.7 | 29.1 | (5.3)"
+    },
+    "casa_pct": {
+      "value": 37.8,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 29,
+      "quote": "Current account savings account ratio (CASA) | % | 40.2 | 39.3 | 37.8 | (3.9)"
+    },
+    "non_interest_income_pct": {
+      "value": null,
+      "unit": null,
+      "disclosed": false,
+      "page_number": null,
+      "quote": null
+    }
+  },
+  "strategic_investment": {
+    "tech_investment_disclosure": {
+      "depth": 3,
+      "summary": "MB accumulated total technology investments of VND 16.8 trillion during the 2015-2025 period and built a team of over 2,500 technology experts accounting for 12% of total staff.",
+      "page_numbers": [
+        29,
+        128
+      ],
+      "quote": "MB has built a team of more than 2,500 technology experts and professionals, accounting for around 12% of its total workforce... with total investment reaching VND 16.8 trillion during the 2015–2025 period."
+    },
+    "it_spend_or_software_value": {
+      "value": 16800.0,
+      "unit": "VND_billion",
+      "disclosed": true,
+      "page_number": 128,
+      "quote": "with total investment reaching VND 16.8 trillion during the 2015–2025 period."
+    },
+    "tech_staff_share_pct": {
+      "value": 12.0,
+      "unit": "%",
+      "disclosed": true,
+      "page_number": 29,
+      "quote": "MB has built a team of more than 2,500 technology experts and professionals, accounting for around 12% of its total workforce"
+    }
+  },
+  "extraction_notes": "All quantitative and qualitative data points were extracted successfully from the provided annual report pages for MB Bank (2025).",
+  "metadata": {
+    "source_file": "2025.pdf",
+    "total_pages": 186,
+    "scanned_pages": 2,
+    "selected_tech_pages": [
+      105,
+      4,
+      19,
+      88,
+      34,
+      29,
+      67,
+      42,
+      33,
+      99
+    ],
+    "selected_financial_pages": [
+      44,
+      46,
+      30,
+      4,
+      29,
+      65
+    ],
+    "pages_sent_to_extractor": [
+      4,
+      19,
+      29,
+      30,
+      33,
+      34,
+      42,
+      44,
+      46,
+      65,
+      67,
+      88,
+      99,
+      105
+    ],
+    "extractor_mode": "gemini",
+    "model_name": "gemini-3.5-flash-lite",
+    "from_cache": false
+  }
+}
